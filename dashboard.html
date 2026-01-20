@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+        <title>Freelance Fleet dashboard</title>
+	    <!-- Bootstrap CSS -->
+        <link rel="stylesheet" href="dashboard css/bootstrap.min.css">
+	    <!----css3---->
+        <link rel="stylesheet" href="dashboard css/custom.css">
+		
+		
+		<!--google fonts -->
+	    <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+	
+	
+	   <!--google material icon-->
+      <link href="https://fonts.googleapis.com/css2?family=Material+Icons"rel="stylesheet">
+
+  </head>
+  <body>
+	<style>
+		/* Main Section */
+		.main {
+			position: relative;
+			padding: 20px;
+			width: 100%;
+		}
+	
+		.main-top {
+			display: flex;
+			width: 100%;
+		}
+	
+		.main-top i {
+			position: absolute;
+			right: 0;
+			margin: 10px 30px;
+			color: rgb(110, 109, 109);
+			cursor: pointer;
+		}
+	
+		.main-skills {
+			display: flex;
+			justify-content: center; /* Center the cards horizontally */
+			align-items: center; /* Center the cards vertically */
+			flex-wrap: wrap; /* Allow cards to wrap to the next line if needed */
+			margin-top: 10px; /* Adjusted margin top */
+		}
+	
+		.main-skills .card {
+			display: flex;
+			flex-direction: column; /* Display children elements in a column */
+			justify-content: space-between; /* Space evenly between children elements */
+			width: 23%; /* Adjust card width */
+			margin: 10px;
+			background: #fff;
+			text-align: center;
+			border-radius: 20px;
+			padding: 15px; /* Adjust card padding */
+			box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+			margin-top: -10px; /* Adjusted negative margin top */
+		}
+	
+		.main-skills .card h3 {
+			font-size: 16px; /* Adjust the font size of h3 */
+			text-transform: capitalize;
+			font-weight: bold; /* Make h3 bold */
+			color: black;
+		}
+	
+		.main-skills .card p {
+			font-size: 12px;
+		}
+	
+		.main-skills .card .button-container {
+			display: flex;
+			justify-content: space-around;
+			margin-top: 10px; /* Adjust button margin */
+		}
+	
+		.main-skills .card button {
+			font-family: cursive;
+			background: #ff4d29;
+			color: #fff;
+			padding: 5px 10px; /* Adjust button padding */
+			border-radius: 10px;
+			cursor: pointer;
+			border: none;
+			outline: none;
+			width: 45%; /* Adjust button width */
+		}
+	
+		.main-skills .card button:hover {
+			background: #ff4d29;
+		}
+	
+		.main-skills .card i {
+			font-size: 22px;
+			padding: 10px;
+		}
+ /* Container */
+ .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+  
+}
+
+
+
+/* Main Section */
+.main-course {
+    width: 97%;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+   
+}
+
+.main-course h1 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.course-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.course-box section {
+   width: 100%;
+    margin-bottom: 20px;
+    padding: 10px;
+   
+    border-radius: 10px;
+  
+    display: flex;
+    align-items: center;
+}
+
+.course-box section img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.course-box section div {
+    flex: 1;
+}
+
+.course-box section h3 {
+    margin-bottom: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.course-box section p {
+    font-size: 14px;
+  
+}
+.main-course h1 {
+    text-align: left; /* Align the heading to the left */
+    font-size: 24px;
+    margin-bottom: 20px;
+	color: black;
+}
+	</style>
+	
+	
+<div class="wrapper">
+     
+	  <div class="body-overlay"></div>
+	 
+	 <!-------sidebar--design------------>
+	 
+	 <div id="sidebar">
+	    <div class="sidebar-header">
+		   <h3><img src="img/images.png" class="img-fluid"/><span>Freelance Fleet</span></h3>
+		</div>
+		<ul class="list-unstyled component m-0">
+		  <li class="active">
+		  <a href="#" class="dashboard"><i class="material-icons">dashboard</i>dashboard </a>
+		  </li>
+		  
+		  <li class="dropdown">
+		  <a href="#homeSubmenu1" data-toggle="collapse" aria-expanded="false" 
+		  class="dropdown-toggle">
+		  <i class="material-icons">aspect_ratio</i>Certificate Verification
+		  </a>
+		  <ul class="collapse list-unstyled menu" id="homeSubmenu1">
+		     <li><a href="qr.html">Qr Scanner</a></li>
+		  </ul>
+		  </li>
+		  
+		  
+		   <li class="dropdown">
+		  <a href="#homeSubmenu2" data-toggle="collapse" aria-expanded="false" 
+		  class="dropdown-toggle">
+		  <i class="material-icons">library_books</i>Freelancer Details
+		  </a>
+		  <ul class="collapse list-unstyled menu" id="homeSubmenu2">
+		     <li><a href="freelancerdetails.php">Freelancer </a></li>
+		
+		  </ul>
+		  </li>
+		  
+		   <li class="dropdown">
+		  <a href="#homeSubmenu3" data-toggle="collapse" aria-expanded="false" 
+		  class="dropdown-toggle">
+		  <i class="material-icons">library_books</i>Client Details
+		  </a>
+		  <ul class="collapse list-unstyled menu" id="homeSubmenu3">
+		     <li><a href="clientdetails.php">Client </a></li>
+		  </ul>
+		  </li>
+		  <li class="dropdown">
+			<a href="#homeSubmenu3" data-toggle="collapse" aria-expanded="false" 
+			class="dropdown-toggle">
+			<i class="material-icons">library_books</i>Work Details
+			</a>
+			<ul class="collapse list-unstyled menu" id="homeSubmenu3">
+			   <li><a href="workdetails.php">Work </a></li>
+			</ul>
+			</li>
+		  
+		   <li class="dropdown">
+		  <a href="#homeSubmenu5" data-toggle="collapse" aria-expanded="false" 
+		  class="dropdown-toggle">
+		  <i class="material-icons">border_color</i>Feedbacks
+		  </a>
+		  <ul class="collapse list-unstyled menu" id="homeSubmenu5">
+		     <li><a href="contactus.php">Contact Us Details</a></li>
+		  </ul>
+		  </li>
+		  
+		  <li class="dropdown">
+		  <a href="#homeSubmenu6" data-toggle="collapse" aria-expanded="false" 
+		  class="dropdown-toggle">
+		  <i class="material-icons">star</i>Reviews And Ratings
+		  </a>
+		  <ul class="collapse list-unstyled menu" id="homeSubmenu6">
+		     <li><a href="clientreview.php">Client</a></li>
+			 <li><a href="freelancerreview.php">Freelancer</a></li>
+		  </ul>
+		  </li>
+		  <li class="">
+		  <a href="todo.html" class=""><i class="material-icons">library_books</i>To-Do List </a>
+		  </li>
+		
+		</ul>
+	 </div>
+	 
+   <!-------sidebar--design- close----------->
+   
+   
+   
+      <!-------page-content start----------->
+   
+      <div id="content">
+	     
+		  <!------top-navbar-start-----------> 
+		     
+		  <div class="top-navbar">
+		     <div class="xd-topbar">
+			     <div class="row">
+				     <div class="col-2 col-md-1 col-lg-1 order-2 order-md-1 align-self-center">
+					    <div class="xp-menubar">
+						    <span class="material-icons text-white">signal_cellular_alt</span>
+						</div>
+					 </div>
+					 
+					 <div class="col-md-5 col-lg-3 order-3 order-md-2">
+					     <div class="xp-searchbar">
+						     <form>
+							    <div class="input-group">
+								  <div class="input-group-append">
+				
+								  </div>
+								</div>
+							 </form>
+						 </div>
+					 </div>
+					 
+					 
+					 <div class="col-10 col-md-6 col-lg-8 order-1 order-md-3">
+					     <div class="xp-profilebar text-right">
+						    <nav class="navbar p-0">
+							   <ul class="nav navbar-nav flex-row ml-auto">				   
+							   <li class="dropdown nav-item">
+							     <a class="nav-link" href="#" data-toggle="dropdown">
+								  <img src="prathiba.jpg" style="width:40px; border-radius:50%;"/>
+								  <span class="xp-user-live"></span>
+								 </a>
+								  <ul class="dropdown-menu small-menu">
+								     <li><a href="#">
+									 <span class="material-icons">person_outline</span>
+									 Profile
+									 </a></li>
+									 <li><a href="logout-admin.php">
+									 <span class="material-icons">logout</span>
+									 Logout
+									 </a></li>
+									 
+								  </ul>
+							   </li>
+							   
+							   
+							   </ul>
+							</nav>
+						 </div>
+					 </div>
+					 
+				 </div>
+				 
+				 <div class="xp-breadcrumbbar text-center">
+				    <h4 class="page-title">Dashboard</h4>
+					<ol class="breadcrumb">
+					  <li class="breadcrumb-item"><a href="index.html">Freelance Fleet</a></li>
+					  <li class="breadcrumb-item active" aria-curent="page">Dashboard</li>
+					</ol>
+				 </div>
+				 
+				 
+			 </div>
+		  </div>
+		  <!------top-navbar-end-----------> 
+		  
+		  
+		   <!------main-content-start-----------> 
+		     
+		      <div class="main-content">
+			     <div class="row">
+				    <div class="col-md-12">
+					   <div class="table-wrapper">
+					     
+					
+					     <div class="row">
+						    
+							    
+							 </div>
+					     </div>
+					   </div>
+					
+						<section class="main">
+							<div class="main-top">
+							  
+							  <i class="fas fa-user-cog"></i>
+							</div>
+							<div class="main-skills">
+							  <div class="card">
+								<i class="fas fa-laptop-code"></i>
+								<h3>Freelancer profiles</h3>
+								<p> update or delete accounts</p>
+								<div class="button-container">
+								<button onclick="navigateTo('updatefemail.html')">Update</button>
+								<button onclick="navigateTo('deletef.php')">Delete</button>
+								</div>
+							</div>
+							  <div class="card">
+								<i class="fab fa-wordpress"></i>
+								<h3>Client Profiles</h3>
+								<p> update or delete accounts details</p>
+								<div class="button-container">
+								<button onclick="navigateTo('updatecemail.html')">Update</button>
+								<button onclick="navigateTo('deletec.php')">Delete</button>
+							  </div>
+							</div>
+							  <div class="card">
+								<i class="fab fa-wordpress"></i>
+								<h3>Freelancer Certificates</h3>
+								<p> add or delete freelancers certificates</p>
+								<div class="button-container">
+								<button onclick="navigateTo('uploadcertificates.php')">Add</button>
+								<button onclick="navigateTo('deletecertificates.php')">Delete</button>
+							  </div>
+							</div>
+							  <div class="card">
+								<i class="fab fa-wordpress"></i>
+								<h3>Jobs</h3>
+								<p> add or delete job details</p>
+								<div class="button-container">
+								<button onclick="navigateTo('')">Add</button>
+								<button onclick="navigateTo('')">Delete</button>
+							  </div>
+							</div>
+							
+
+					   </table>
+					
+					   <section class="main-course">
+						<h1>Freelance Fleet Administrators</h1>
+						<div class="course-box">
+							<section>
+								<img class="profile-pic" src="prathiba.jpg" alt="Prathiba's Profile">
+								<div>
+									<h3>Prathiba.D</h3>
+									<p>Freelance Fleet.<br> ID:ff016<br>Email:freelancefleet123@gmail.com</p>
+								</div>
+							</section>
+				
+							<section>
+								<img class="profile-pic" src="deva.jpg" alt="Deva's Profile">
+								<div>
+									<h3>Deva Dharshini.C</h3>
+									<p>Freelance Fleet.<br> ID:ff004<br>Email: freelancefleet123@gmail.com</p>
+								</div>
+							</section>	
+									   <!----add-modal start--------->
+		<div class="modal fade" tabindex="-1" id="addEmployeeModal" role="dialog">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Add Employees</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+		    <label>Name</label>
+			<input type="text" class="form-control" required>
+		</div>
+		<div class="form-group">
+		    <label>Email</label>
+			<input type="emil" class="form-control" required>
+		</div>
+		<div class="form-group">
+		    <label>Address</label>
+			<textarea class="form-control" required></textarea>
+		</div>
+		<div class="form-group">
+		    <label>Phone</label>
+			<input type="text" class="form-control" required>
+		</div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-success">Add</button>
+      </div>
+    </div>
+  </div>
+</div>
+		   
+					 <!----delete-modal start--------->
+		<div class="modal fade" tabindex="-1" id="deleteEmployeeModal" role="dialog">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Delete Freelancers or Clients</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p>Are you sure you want to delete this Records</p>
+		<p class="text-warning"><small>this action Cannot be Undone,</small></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-success">Delete</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+					   <!----edit-modal end--------->   
+					   
+					
+					
+				 
+			     </div>
+			  </div>
+		  
+		    <!------main-content-end-----------> 		 
+	  </div>
+   
+</div>
+
+<!-------complete html----------->
+     <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+   <script src="dashboard js/jquery-3.3.1.slim.min.js"></script>
+   <script src="dashboard js/popper.min.js"></script>
+   <script src="dashboard js/bootstrap.min.js"></script>
+   <script src="dashboard js/"></script>
+  
+  
+  <script type="text/javascript">
+       $(document).ready(function(){
+	      $(".xp-menubar").on('click',function(){
+		    $("#sidebar").toggleClass('active');
+			$("#content").toggleClass('active');
+		  });
+		  
+		  $('.xp-menubar,.body-overlay').on('click',function(){
+		     $("#sidebar,.body-overlay").toggleClass('show-nav');
+		  });
+		  
+	   });
+        function navigateTo(url) {
+            window.location.href = url;
+        }
+  </script>
+  
+  
+
+
+
+  </body>
+  
+  </html>
+
+
