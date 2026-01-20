@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>QR scanner</title>
+ 
+    <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js
+"></script>
+  <link rel="stylesheet" href="css/qr.css">
+  <style>
+       .go-back-btn {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      background-color: orange;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none; /* Remove underline from link */
+    }
+
+    .go-back-btn:hover {
+      background-color: darkorange; /* Change color on hover */
+    }
+  </style>
+</head>
+  <body>
+
+    <div class="container">
+      <header>
+        <p>QR Scanner</p>
+      </header>
+      <main>
+        <div class="image-container">
+          <label for="img">
+            <div class="img-scan">scan or upload QR</div>
+            <div class="scan-line"></div>
+          </label>
+          <input type="file" id="img" accept="image/*">
+        </div>
+        <div class="result">
+          <div class="animation-container">
+            
+          </div>
+          <div class="result-container">
+            <p class="data"></p>
+            <section class="copy-logo">
+              <img src="/copy (1).png" width="20px">
+            </section>
+          </div>
+        </div>
+        <a href="dashboard.html" class="go-back-btn">Go Back</a>
+      </main>
+    </div>
+  <script src="main.js"></script>
+</body>
+</html>
